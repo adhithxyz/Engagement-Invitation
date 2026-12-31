@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ardra &amp; Vaishnav Engagement</title>
+<meta name="claude:search" content="An animated engagement invitation website. Guests tap an envelope, hear music, see the couple, a countdown, a car ride and the venue with a QR code.">
+<meta name="theme-color" content="#7b1e2b">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@600&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Poppins:wght@400;600&family=Noto+Serif+Malayalam:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--c:#fdf7df;--m:#7b1e2b;--g:#b8862b;--t:#4a3426}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip}
+body{background:var(--c);color:var(--t);font:500 19px/1.6 'Cormorant Garamond',serif;text-align:center;overflow-x:hidden}
+body.locked{overflow:hidden;height:100vh}
+h1,h2,.s{font-family:'Great Vibes',cursive;color:var(--m);font-weight:400;line-height:1.2}
+h2{font-size:2.7rem;margin-bottom:18px}
+section{position:relative;padding:64px 22px;max-width:620px;margin:auto}
+.ml{font-family:'Noto Serif Malayalam',serif;color:var(--g);font-size:1.5rem}
+.k{letter-spacing:.3em;font-size:.8rem;color:var(--g);font-weight:700}
+.btn{display:inline-block;margin:6px;padding:11px 24px;border-radius:40px;background:var(--m);color:#fff;text-decoration:none;border:0;font:700 1rem 'Cormorant Garamond',serif;cursor:pointer}
+.btn.o{background:none;color:var(--m);border:1.5px solid var(--m)}
+.rv{opacity:0;transform:translateY(40px);transition:1s ease}.rv.in{opacity:1;transform:none}
+.rv.l{transform:translateX(-70px) rotate(-6deg)}.rv.r{transform:translateX(70px) rotate(6deg)}.rv.z{transform:scale(.7)}
+.rv.l.in{transform:rotate(-2.5deg)}.rv.r.in{transform:rotate(2.5deg)}.rv.z.in{transform:none}
+@keyframes pop{from{opacity:0;transform:translateY(30px) rotate(12deg) scale(.4)}to{opacity:1;transform:none}}
+@keyframes shine{to{background-position:200% 0}}
+.shine{background:linear-gradient(100deg,var(--m) 40%,#d9a441 50%,var(--m) 60%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 3.5s linear infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes beat{50%{transform:scale(1.18)}}
+.petal{position:fixed;top:-30px;z-index:30;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(60px,108vh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
+</style></head>
+<body class="locked">
+
+<style>
+#cover{position:fixed;inset:0;z-index:50;background:radial-gradient(circle,#9b2c3c,#4d0f19);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fbe9c3;transition:opacity 1s .7s,visibility 0s 1.7s;cursor:pointer;padding:20px}
+#cover.open{opacity:0;visibility:hidden}
+.env{width:270px;height:180px;position:relative;margin:34px;background:#f4dfae;border-radius:8px;box-shadow:0 20px 40px #0007;animation:float 3s infinite ease-in-out;perspective:600px}
+.flap{position:absolute;inset:0 0 auto;height:105px;background:#e9ca87;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s}
+.seal{position:absolute;left:105px;top:72px;width:60px;height:60px;border-radius:50%;background:var(--m);font:700 1.15rem/60px 'Cormorant Garamond',serif;letter-spacing:.04em;color:#fbe9c3;animation:beat 1.4s infinite}
+.open .flap{transform:rotateX(180deg)}.open .seal{opacity:0}
+</style>
+<div id="cover" role="button" tabindex="0" aria-label="Open invitation">
+ <p class="s" style="color:inherit;font-size:2.2rem">Dear Guest,</p><p>you have a letter</p>
+ <div class="env"><div class="flap"></div><div class="seal">A&amp;V</div></div>
+ <p class="k" style="color:inherit">Tap the envelope to open</p>
+</div>
+
+<style>
+#hero{padding-top:40px}
+#hero h1{font-family:"Dancing Script",cursive;font-weight:600;font-size:clamp(3.4rem,17vw,6rem)}
+#hero h1 .amp{display:block;font-size:.55em;color:var(--g)}
+.art{width:100%;max-width:440px;display:block;margin:14px auto;-webkit-mask-image:radial-gradient(ellipse 70% 62% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 70% 62% at 50% 50%,#000 62%,transparent 100%);animation:float 6s infinite ease-in-out}
+</style>
+<section id="hero">
+ <p class="ml">വിവാഹ നിശ്ചയം</p><p class="k">We're getting engaged</p>
+ <h1><span class="ch">Ardra</span><span class="amp">&amp;</span><span class="ch">Vaishnav</span></h1>
+ <img class="art" src="assets/cartoon.jpg" alt="Illustration of Ardra and Vaishnav in Kerala attire">
+ <p class="k">Sunday · 10 January 2027 · 11:00 AM</p>
+</section>
+
+<section>
+ <h2 class="rv">With joyful hearts</h2>
+ <p class="rv">Together with our families, we invite you and your loved ones to celebrate the engagement of</p>
+ <p class="s rv z" style="font:600 2.4rem/1.3 'Dancing Script',cursive">Ardra &amp; Vaishnav</p>
+ <p class="rv">Your presence and blessings will make our day complete.</p>
+</section>
+
+<style>
+.ph{width:86%;display:block;margin:0 auto;box-shadow:0 14px 34px #5a3b1a44;border-radius:6px;overflow:hidden;background:#000}
+.ph img{display:block;width:100%}
+.heart{font-size:2.4rem;color:var(--m);margin:22px;animation:beat 1.2s infinite}
+</style>
+<section>
+ <h2 class="rv">Two hearts, one journey</h2>
+ <figure class="ph rv l"><img src="assets/photo1.jpg" alt="Ardra and Vaishnav smiling at each other"></figure>
+ <div class="heart">♥</div>
+ <figure class="ph rv r"><img src="assets/photo2.jpg" alt="Ardra and Vaishnav by a wooden door"></figure>
+</section>
+
+<style>
+.cd{display:flex;gap:8px;justify-content:center}
+.cd div{flex:1;background:#fff8;border:1px solid var(--g);border-radius:60px 60px 10px 10px;padding:18px 2px 10px}
+.cd b{display:block;font-size:2rem;color:var(--m);font-variant-numeric:tabular-nums}
+</style>
+<section>
+ <h2 class="rv">Counting the moments</h2>
+ <div class="cd rv z"><div><b id="d">0</b>Days</div><div><b id="h">0</b>Hours</div><div><b id="mi">0</b>Mins</div><div><b id="se">0</b>Secs</div></div>
+</section>
+
+<style>
+#route{padding-left:10px;padding-right:10px;font-family:Poppins,sans-serif;font-size:15px}
+#route h2{font:700 2rem 'Cormorant Garamond',serif}
+#route h2 em{font:400 2.5rem 'Great Vibes',cursive;color:var(--g)}
+#map{position:relative;padding:0 0 110px 82px;margin-top:40px;text-align:left}
+#lane{position:absolute;left:0;top:0;bottom:0;width:82px}
+#lane svg#ls{width:100%;height:100%;overflow:visible}
+.pin{position:absolute;width:46px;height:46px;left:21px;display:flex;align-items:center;justify-content:center;border:3px solid #c29a45;background:#fffdf7;border-radius:50%;box-shadow:0 5px 12px #0003;font:700 20px 'Cormorant Garamond',serif}
+.pin.num{top:215px;background:#7b1e2b;color:#f0d488;border-radius:50% 50% 0 50%;transform:rotate(45deg)}
+.pin.num b{transform:rotate(-45deg)}
+#car{position:absolute;left:0;top:0;width:136px;height:91px;margin:-58px 0 0 -66px;z-index:2;will-change:transform;filter:drop-shadow(0 6px 5px #0004)}
+#car svg{width:100%;height:100%;overflow:visible}
+.wheel{transform-box:fill-box;transform-origin:center}
+.start{min-height:190px;padding:4px 0 0 8px;color:#7a6a5c}
+.start b{display:block;font:700 1.6rem 'Cormorant Garamond',serif;color:var(--m)}
+.stop{background:#fffdf7;border-radius:20px;padding:22px 16px;box-shadow:0 10px 28px #5a3b1a26}
+.tag{display:inline-block;background:#f6ebca;color:#94712a;border-radius:30px;padding:5px 14px;font:600 12px Poppins,sans-serif;letter-spacing:.12em}
+.lab{display:block;font:600 11px Poppins,sans-serif;letter-spacing:.25em;color:#a07c2f;text-transform:uppercase;margin-top:14px}
+.stop .val{font:700 1.3rem/1.35 'Cormorant Garamond',serif;color:#3a2a26}
+.here{font:400 2.7rem/1.3 'Great Vibes',cursive;color:var(--m)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stop .btn{margin:8px 6px 0 0}
+.qr{width:160px;display:block;margin:20px auto 4px;border-radius:10px;mix-blend-mode:multiply}
+</style>
+<section id="route">
+ <h2 class="rv">Our engagement-day <em>route map</em></h2>
+ <p class="rv">Hop in! Scroll down and ride along with us, to our വിവാഹ നിശ്ചയം.</p>
+ <div id="map">
+  <div id="lane"><svg id="ls" aria-hidden="true"><path id="edge" fill="none" stroke="#e2cd9d" stroke-width="34"/><path id="road" fill="none" stroke="#6f625c" stroke-width="26"/><path id="dash" fill="none" stroke="#fff6da" stroke-width="2.5" stroke-dasharray="14 14"/></svg>
+   <div class="pin" style="top:-10px"><svg width="28" height="28" viewBox="0 0 24 24" aria-label="Home"><path d="M3 11 12 3l9 8v10H3Z" fill="none" stroke="#7b1e2b" stroke-width="2" stroke-linejoin="round"/><path d="M12 18l-3.5-3.5c-2-2.5 1.5-5 3.5-2 2-3 5.500-.5 3.500 2Z" fill="#c02f3f"/></svg></div>
+   <div class="pin num"><b>1</b></div>
+   <div class="pin" style="bottom:20px" aria-hidden="true">💍</div>
+   <div id="car"><svg viewBox="0 0 300 200" role="img" aria-label="Cartoon Ardra and Vaishnav in a decorated vintage car">
+ <path d="M212 104 Q232 66 276 74 L288 98 Q260 92 244 110Z" fill="#5a2f1e" stroke="#35190f" stroke-width="3"/>
+ <image href="assets/couple.png" x="92" y="6" width="150" height="137"/>
+ <path d="M62 66 L96 62 L110 112 L80 116Z" fill="#cfe8ef" fill-opacity=".75" stroke="#8a7a66" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M14 140 Q12 104 46 100 L96 108 Q112 112 122 108 L212 104 Q224 118 248 106 Q292 108 290 146 Q290 164 266 164 L34 164 Q14 162 14 140Z" fill="#f3e6c4" stroke="#7a5a32" stroke-width="3"/>
+ <path d="M122 110 Q130 156 168 156 L196 156 Q214 150 214 106" fill="none" stroke="#b99a63" stroke-width="2.5"/>
+ <path d="M30 172 Q36 128 72 128 Q108 128 114 166 L182 166 Q190 128 228 128 Q266 128 274 170" fill="none" stroke="#c9a86a" stroke-width="11" stroke-linecap="round"/>
+ <rect x="2" y="156" width="30" height="9" rx="4" fill="#d8d2c4" stroke="#7a6a55"/><rect x="272" y="152" width="24" height="9" rx="4" fill="#d8d2c4" stroke="#7a6a55"/>
+ <circle cx="24" cy="130" r="10" fill="#ffe9a0" stroke="#8a6a2e" stroke-width="3"/>
+ <path d="M96 114 Q150 140 214 112" fill="none" stroke="#c8354a" stroke-width="3"/><path d="M96 116 Q150 154 214 114" fill="none" stroke="#3f8f5b" stroke-width="3"/>
+ <path d="M214 112 q14 16 4 30 M214 112 q26 10 26 30" fill="none" stroke="#e0a11b" stroke-width="3"/>
+ <circle cx="16" cy="108" r="6.5" fill="#f59e1b" stroke="#b86a10" stroke-width=".8"/><circle cx="25" cy="100" r="6.5" fill="#fffaf0" stroke="#b86a10" stroke-width=".8"/><circle cx="35" cy="96" r="6.5" fill="#e8590c" stroke="#b86a10" stroke-width=".8"/><circle cx="46" cy="97" r="6.5" fill="#f59e1b" stroke="#b86a10" stroke-width=".8"/><circle cx="56" cy="102" r="6.5" fill="#fffaf0" stroke="#b86a10" stroke-width=".8"/><circle cx="65" cy="108" r="6.5" fill="#e8590c" stroke="#b86a10" stroke-width=".8"/><circle cx="74" cy="111" r="6.5" fill="#f59e1b" stroke="#b86a10" stroke-width=".8"/><circle cx="84" cy="109" r="6.5" fill="#fffaf0" stroke="#b86a10" stroke-width=".8"/><circle cx="14" cy="119" r="6.5" fill="#e8590c" stroke="#b86a10" stroke-width=".8"/><circle cx="13" cy="130" r="6.5" fill="#f59e1b" stroke="#b86a10" stroke-width=".8"/><circle cx="84" cy="120" r="6.5" fill="#fffaf0" stroke="#b86a10" stroke-width=".8"/><circle cx="20" cy="139" r="6.5" fill="#e8590c" stroke="#b86a10" stroke-width=".8"/>
+ <g class="wheel"><circle cx="72" cy="168" r="28" fill="#2b2523"/><circle cx="72" cy="168" r="17" fill="#e9e2d2"/><circle cx="72" cy="168" r="6" fill="#8a7a66"/><path d="M72 151v34M55 168h34M60 156l24 24M84 156l-24 24" stroke="#8a7a66" stroke-width="2"/></g>
+ <g class="wheel"><circle cx="228" cy="168" r="28" fill="#2b2523"/><circle cx="228" cy="168" r="17" fill="#e9e2d2"/><circle cx="228" cy="168" r="6" fill="#8a7a66"/><path d="M228 151v34M211 168h34M216 156l24 24M240 156l-24 24" stroke="#8a7a66" stroke-width="2"/></g>
+ <rect x="4" y="140" width="56" height="32" rx="5" fill="#fffdf4" stroke="#7b1e2b" stroke-width="2"/>
+ <text x="32" y="154" text-anchor="middle" font-family="'Great Vibes',cursive" font-size="14" fill="#7b1e2b">Just</text><text x="32" y="168" text-anchor="middle" font-family="'Great Vibes',cursive" font-size="14" fill="#7b1e2b">Engaged</text>
+</svg></div>
+  </div>
+  <div class="start"><b>Start</b>from wherever you are</div>
+  <div class="stop rv">
+   <span class="tag">STOP 01 · MORNING ☀️</span>
+   <span class="lab">The Engagement</span>
+   <div class="here">We're here! 🎉</div>
+   <div class="two"><div><span class="lab">Date</span><div class="val">Sun, 10 Jan 2027</div></div><div><span class="lab">Time</span><div class="val">11:00 AM</div></div></div>
+   <span class="lab">Passenger</span><div class="val">You &amp; family ♥</div>
+   <p style="margin-top:14px">📍 Vyapara Bhavan Hall, Kodungallur</p>
+  <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Vyapara+Bhavan+Hall%2C+Kodungallur">Open in Maps</a>
+  <a class="btn o" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ardra+%26+Vaishnav+Engagement&dates=20270110T053000Z/20270110T083000Z&location=Vyapara+Bhavan+Hall%2C+Kodungallur">Add to Calendar</a>
+   <img class="qr" src="assets/qr.jpg" alt="QR code"><p style="text-align:center;color:#7a6a5c">Scan the QR ♥</p>
+  </div>
+ </div>
+</section>
+
+<section style="padding-bottom:110px">
+ <h2 class="rv">Happily ever after</h2>
+ <p class="rv">Thank you for being part of our story. We can't wait to see you!</p>
+ <p class="s rv z" style="font:600 2.2rem/1.3 'Dancing Script',cursive">With love,<br>Ardra &amp; Vaishnav</p>
+ <p class="k rv">#ardraengagesvaishnav</p>
+</section>
+
+<button id="snd" class="btn" style="position:fixed;right:10px;bottom:14px;z-index:40" aria-label="Play or pause music">♫ Play</button>
+<audio id="au" src="assets/music.mp3" loop preload="auto"></audio>
+<script>
+const $=i=>document.getElementById(i),au=$('au'),snd=$('snd');
+au.onplay=()=>snd.textContent='❚❚ Music';au.onpause=()=>snd.textContent='♫ Play';
+snd.onclick=()=>au.paused?au.play().catch(()=>{}):au.pause();
+const G='linear-gradient(90deg,#000 0,#000 var(--p),transparent calc(var(--p) + 18%))';
+CSS.registerProperty&&CSS.registerProperty({name:'--p',syntax:'<percentage>',inherits:false,initialValue:'-18%'});
+document.querySelectorAll('.ch').forEach((e,i)=>{e.style.cssText+=`-webkit-mask-image:${G};mask-image:${G};--p:-18%;padding:.1em .15em;margin:-.1em 0;opacity:1`;e.dataset.d=.3+i*1.5});
+const amp=document.querySelector('.amp');amp.style.opacity=0;
+function write(){document.querySelectorAll('.ch').forEach(e=>{
+ e.animate([{'--p':'-18%'},{'--p':'100%'}],{duration:1300,delay:e.dataset.d*1000,fill:'forwards',easing:'cubic-bezier(.37,0,.63,1)'}).onfinish=()=>{e.style.webkitMaskImage=e.style.maskImage='none'}});
+ amp.animate([{opacity:0,transform:'scale(.4)'},{opacity:1,transform:'none'}],{duration:700,delay:1400,fill:'both',easing:'ease-out'})}
+function petal(){const p=document.createElement('span');p.className='petal';p.textContent=['♥','♥','♥','♥'][Math.random()*4|0];
+ p.style.cssText=`color:${['#c02f3f','#eaa9b8','#efc24f'][Math.random()*3|0]};left:${Math.random()*95}vw;font-size:${12+Math.random()*12}px;animation-duration:${6+Math.random()*5}s`;document.body.append(p);setTimeout(()=>p.remove(),11000)}
+let opened=false;
+function open_(){if(opened)return;opened=true;au.play().catch(()=>{});$('cover').classList.add('open');
+ setTimeout(()=>{document.body.classList.remove('locked');$('hero').classList.add('go');write()},900);
+ for(let i=0;i<9;i++)setTimeout(petal,i*180);setInterval(()=>{if(!document.hidden)petal()},3000)}
+$('cover').onclick=open_;$('cover').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open_()}};
+const io=new IntersectionObserver(a=>a.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const T=Date.parse('2027-01-10T11:00:00+05:30');
+function tick(){let s=Math.max(0,(T-Date.now())/1000|0);$('d').textContent=s/86400|0;$('h').textContent=s/3600%24|0;$('mi').textContent=s/60%60|0;$('se').textContent=s%60}
+tick();setInterval(tick,1000);
+const map=$('map'),road=$('road'),car=$('car'),wheels=car.querySelectorAll('.wheel');let H=0,L=0;
+function build(){H=map.offsetHeight;const N=Math.max(1,Math.round(H/300)),h=(H-50)/N;let d='M44 14';
+ for(let k=0;k<N;k++){const y=14+k*h,x=k%2?30:58;d+=` C${x} ${y+h*.3} ${x} ${y+h*.7} 44 ${y+h}`}
+ ['edge','road','dash'].forEach(i=>$(i).setAttribute('d',d));L=road.getTotalLength();drive()}
+function drive(){if(!L)return;const y=Math.min(H-90,Math.max(110,innerHeight*.5-map.getBoundingClientRect().top));
+ let lo=0,hi=L;for(let k=0;k<20;k++){const m=(lo+hi)/2;road.getPointAtLength(m).y<y?lo=m:hi=m}
+ const p=road.getPointAtLength(lo),q=road.getPointAtLength(Math.min(L,lo+10));
+ car.style.transform=`translate(${p.x+6}px,${p.y}px) rotate(${-14+(p.x-q.x)*3}deg)`;
+ wheels.forEach(w=>w.style.transform=`rotate(${-y*2}deg)`)}
+new ResizeObserver(build).observe(map);addEventListener('scroll',drive,{passive:true});addEventListener('resize',drive);
+</script>
+</body></html>
